@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#061a3a" />
+    <title>Alazia Tchedema Moise — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="Accueil">
+        <img class="computer-logo" src="assets/portrait.png" alt="Alazia Tchedema Moise" />
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="navigation" id="primary-navigation" aria-label="Navigation principale">
+        <a class="nav-link is-active" href="#accueil" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8v10h-6v-7H9v7H3z" /></svg>
+          <span>Accueil</span>
+        </a>
+        <a class="nav-link" href="#apropos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm-9 10a9 9 0 0 1 18 0z" /></svg>
+          <span>À propos</span>
+        </a>
+        <a class="nav-link" href="#competences">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m19.4 13 .1-1-.1-1 2-1.6-2-3.5-2.4 1a8 8 0 0 0-1.7-1L15 3h-4l-.4 2.9a8 8 0 0 0-1.7 1l-2.4-1-2 3.5 2 1.6-.1 1 .1 1-2 1.6 2 3.5 2.4-1a8 8 0 0 0 1.7 1L11 22h4l.4-2.9a8 8 0 0 0 1.7-1l2.4 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z" /></svg>
+          <span>Compétences</span>
+        </a>
+        <a class="nav-link" href="#projets">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4V2h6v2h5a2 2 0 0 1 2 2v14H2V6a2 2 0 0 1 2-2zm2 0h2V3h-2zm-9 7h8v2h4v-2h8v4H2z" /></svg>
+          <span>Projets</span>
+        </a>
+        <a class="nav-link" href="#formations">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 9 11-6 11 6-11 6zm4 4 7 4 7-4v5l-7 4-7-4zm16-2h2v8h-2z" /></svg>
+          <span>Formations</span>
+        </a>
+        <a class="nav-link" href="#documents">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1v5h5M8 12h8v2H8zm0 4h8v2H8z" /></svg>
+          <span>Documents</span>
+        </a>
+        <a class="nav-link" href="#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z" /></svg>
+          <span>Contact</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil" aria-labelledby="hero-title">
+        <div class="portrait" role="img" aria-label="Portrait d’Alazia Tchedema Moise"></div>
+        <div class="blue-orbit" aria-hidden="true"></div>
+        <div class="blue-swoosh" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Bonjour, je suis</p>
+          <h1 id="hero-title">ALAZIA TCHEDEMA <span>MOISE</span></h1>
+          <div class="title-rule"></div>
+          <h2>Ingénieur en Génie Informatique</h2>
+          <p class="hero-description">
+            Passionné par la Data Science, l'Intelligence Artificielle<br class="desktop-break" />
+            et les Technologies Innovantes.
+          </p>
+          <a class="primary-button" href="https://drive.google.com/drive/folders/1lcc0e3hy-R9dgswOW23Vlf0wJIti5fdK?usp=sharing" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 20h14v-2H5v2Zm7-3 6-6h-4V3h-4v8H6l6 6Z" />
+            </svg>
+            Télécharger tout sur moi
+          </a>
+        </div>
+
+        <div class="bottom-controls" aria-hidden="true">
+          <div class="slide-controls"><span>‹</span><span>›</span></div>
+          <div class="view-controls"><span>⊕</span><span>⌄</span></div>
+        </div>
+      </section>
+
+      <section class="about-section" id="apropos" aria-labelledby="about-title">
+        <div class="about-inner">
+          <header class="about-heading">
+            <p class="section-kicker">Mon parcours</p>
+            <h2 id="about-title">À propos de moi</h2>
+            <p>
+              Étudiant en génie informatique à la recherche d'un stage, je suis passionné par les
+              solutions technologiques innovantes et le développement web et mobile. Je souhaite
+              continuer à apprendre et à mettre mes compétences en pratique.
+            </p>
+          </header>
+
+          <div class="about-grid">
+            <section class="about-block skills-block" id="competences" aria-labelledby="skills-title">
+              <p class="section-kicker">Savoir-faire</p>
+              <h3 id="skills-title">Compétences</h3>
+              <ul class="skill-list">
+                <li><span>Développement d'applications web</span><strong>70 %</strong><small>PHP, React, Python, Django</small></li>
+                <li><span>Développement mobile</span><strong>40 %</strong><small>Kotlin, Flutter</small></li>
+                <li><span>Design UI/UX</span><strong>50 %</strong><small>Figma</small></li>
+                <li><span>Rédaction de documents numériques</span><strong>90 %</strong><small>LaTeX</small></li>
+                <li><span>Installation de systèmes d'exploitation</span><strong>80 %</strong><small>Linux, Windows</small></li>
+                <li><span>Bureautique</span><strong>63 %</strong><small>Microsoft Office</small></li>
+              </ul>
+            </section>
+
+            <section class="about-block experience-block" aria-labelledby="experience-title">
+              <p class="section-kicker">Expérience pratique</p>
+              <h3 id="experience-title">Expériences</h3>
+              <ol class="timeline">
+                <li>
+                  <time datetime="2024">2024</time>
+                  <div><h4>Création d'une carte scolaire et visites</h4><p>Parcours académique à l'Institut National Supérieur des Sciences et Techniques d'Abéché.</p></div>
+                </li>
+                <li>
+                  <time datetime="2025">2025</time>
+                  <div><h4>Travaux pratiques : création d'un site web</h4><p>Travaux réalisés dans le cadre du parcours à l'Institut National Supérieur des Sciences et Techniques d'Abéché.</p></div>
+                </li>
+              </ol>
+            </section>
+
+            <section class="about-block projects-block" id="projets" aria-labelledby="projects-title">
+              <p class="section-kicker">Réalisations</p>
+              <h3 id="projects-title">Mes projets</h3>
+              <div class="project-list">
+                <article class="project-item">
+                  <div>
+                    <h4>Créateur de CV en ligne</h4>
+                    <p>Application pour concevoir un CV professionnel, le personnaliser et l'imprimer ou l'enregistrer en PDF.</p>
+                  </div>
+                  <a class="project-link" href="https://alaziapotiphar553-hash.github.io/CV_github/" target="_blank" rel="noopener noreferrer">
+                    Visiter le projet
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3ZM5 5h6v2H7v10h10v-4h2v6H5V5Z" /></svg>
+                  </a>
+                </article>
+                <article class="project-item">
+                  <div>
+                    <h4>Gestion des emplois du temps — INSTA</h4>
+                    <p>Application web pour consulter les emplois du temps, gérer les créneaux et accéder à un espace sécurisé.</p>
+                  </div>
+                  <a class="project-link" href="https://gestion-de-l-emploi.web.app/" target="_blank" rel="noopener noreferrer">
+                    Visiter le projet
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3ZM5 5h6v2H7v10h10v-4h2v6H5V5Z" /></svg>
+                  </a>
+                </article>
+              </div>
+            </section>
+
+            <section class="about-block education-block" aria-labelledby="education-title">
+              <p class="section-kicker">Parcours scolaire</p>
+              <h3 id="education-title">Diplômes scolaires</h3>
+              <ol class="timeline">
+                <li><time>2023–2024</time><div><h4>Baccalauréat, série C</h4></div></li>
+                <li><time>2020–2021</time><div><h4>Brevet</h4><p>Collège Abdoulaye Douh Bouse de Bongor.</p></div></li>
+              </ol>
+            </section>
+
+            <section class="about-block training-block" id="formations" aria-labelledby="training-title">
+              <p class="section-kicker">Parcours universitaire</p>
+              <h3 id="training-title">Formation universitaire</h3>
+              <ol class="timeline">
+                <li><time>En cours</time><div><h4>Licence 3 — Génie informatique</h4></div></li>
+                <li><time>2025–2026</time><div><h4>Licence 2 — Génie logiciel</h4></div></li>
+                <li><time>2024–2025</time><div><h4>Licence 1 — Génie logiciel</h4></div></li>
+              </ol>
+            </section>
+
+            <section class="about-block certifications-block" id="documents" aria-labelledby="certifications-title">
+              <p class="section-kicker">Compléments</p>
+              <h3 id="certifications-title">Certifications</h3>
+              <ul class="plain-list">
+                <li><time>2024</time><div><h4>Installation de systèmes d'exploitation</h4><p>Linux et Windows · Centre Carzel</p></div></li>
+                <li><time>2025</time><div><h4>Collecte de données avec KoboToolbox</h4><p>Centre des connaissances</p></div></li>
+                <li><time>2026</time><div><h4>Microsoft Office</h4><p>Centre Carzel</p></div></li>
+              </ul>
+            </section>
+
+            <section class="about-block languages-block" aria-labelledby="languages-title">
+              <p class="section-kicker">Communication</p>
+              <h3 id="languages-title">Langues</h3>
+              <ul class="language-list">
+                <li><span>Français</span><strong>90 %</strong></li>
+                <li><span>Anglais</span><strong>50 %</strong></li>
+                <li><span>Arabe local</span><strong>40 %</strong></li>
+              </ul>
+            </section>
+
+            <section class="about-block contact-block" id="contact" aria-labelledby="contact-title">
+              <p class="section-kicker">Me joindre</p>
+              <h3 id="contact-title">Contact</h3>
+              <address>
+                <a href="mailto:alaziapotiphar553@gmail.com">alaziapotiphar553@gmail.com</a>
+                <a href="https://wa.me/23566513152" target="_blank" rel="noopener noreferrer">WhatsApp · +235 66 51 31 52</a>
+                <a href="https://wa.me/23592606005" target="_blank" rel="noopener noreferrer">WhatsApp · +235 92 60 60 05</a>
+                <span>Bongor, Tchad</span>
+              </address>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-identity">
+          <img class="footer-avatar" src="assets/portrait.png" alt="Portrait d’Alazia Tchedema Moise" />
+          <a class="footer-brand" href="#accueil">Alazia Tchedema Moise</a>
+        </div>
+        <nav class="footer-contact" aria-label="Me contacter">
+          <a href="https://wa.me/23566513152" target="_blank" rel="noopener noreferrer">WhatsApp · +235 66 51 31 52</a>
+          <a href="https://wa.me/23592606005" target="_blank" rel="noopener noreferrer">WhatsApp · +235 92 60 60 05</a>
+          <a href="mailto:alaziapotiphar553@gmail.com">alaziapotiphar553@gmail.com</a>
+        </nav>
+        <p class="footer-copy">© 2026 Alazia Tchedema Moise</p>
+      </div>
+    </footer>
+  </body>
+</html>
