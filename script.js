@@ -63,3 +63,30 @@ window.addEventListener("hashchange", () => setActiveLink(window.location.hash |
 
 setActiveLink(window.location.hash || "#accueil");
 updateActiveSection();
+
+const projectsSection = document.getElementById("projets");
+const projectItems = projectsSection?.querySelectorAll(".project-item") ?? [];
+
+if (projectsSection && projectItems.length) {
+  projectsSection.classList.add("is-ready");
+
+  if ("IntersectionObserver" in window) {
+    const projectsObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+
+          projectItems.forEach((item, index) => {
+            window.setTimeout(() => item.classList.add("is-visible"), index * 180);
+          });
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.18 }
+    );
+
+    projectsObserver.observe(projectsSection);
+  } else {
+    projectItems.forEach((item) => item.classList.add("is-visible"));
+  }
+}
