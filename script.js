@@ -76,16 +76,14 @@ if (projectsSection && projectItems.length) {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
 
-          projectItems.forEach((item, index) => {
-            window.setTimeout(() => item.classList.add("is-visible"), index * 180);
-          });
+          entry.target.classList.add("is-visible");
           observer.unobserve(entry.target);
         });
       },
-      { threshold: 0.18 }
+      { threshold: 0.1 }
     );
 
-    projectsObserver.observe(projectsSection);
+    projectItems.forEach((item) => projectsObserver.observe(item));
   } else {
     projectItems.forEach((item) => item.classList.add("is-visible"));
   }
