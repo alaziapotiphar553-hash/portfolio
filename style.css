@@ -7,8 +7,8 @@
   --color-ink: #f7f9ff;
   --color-muted: #c0cde0;
   --color-line: rgba(159, 190, 225, 0.25);
-  --color-external: #176b3a;
-  --color-external-light: #63d98f;
+  --color-external: #176b78;
+  --color-external-light: #70d5e0;
   font-family: "Inter", Arial, sans-serif;
   color: #f7f9ff;
   background: var(--color-night);
@@ -272,7 +272,7 @@ a {
   border-radius: 32px;
   border: 1px solid var(--color-external);
   background: var(--color-external);
-  box-shadow: 0 8px 24px rgba(23, 107, 58, 0.32);
+  box-shadow: 0 8px 24px rgba(23, 107, 120, 0.32);
   font-size: 15px;
   font-weight: 600;
   animation: button-nudge 4s ease-in-out infinite;
@@ -291,21 +291,21 @@ a {
   color: white;
   font-size: 14px;
   font-weight: 600;
-  box-shadow: 0 6px 18px rgba(23, 107, 58, 0.28);
+  box-shadow: 0 6px 18px rgba(23, 107, 120, 0.28);
   transition: background-color 160ms ease, transform 160ms ease;
 }
 
 .hero-document-link:hover,
 .hero-document-link:focus-visible {
   color: white;
-  background: #0f542d;
+  background: #105561;
   transform: translateY(-1px);
 }
 
 .primary-button:hover {
-  border-color: #0f542d;
-  background: #0f542d;
-  box-shadow: 0 10px 32px rgba(23, 107, 58, 0.45);
+  border-color: #105561;
+  background: #105561;
+  box-shadow: 0 10px 32px rgba(23, 107, 120, 0.45);
   animation-play-state: paused;
   transform: translateY(-2px);
 }
@@ -545,7 +545,7 @@ a {
     border-color: var(--color-external);
     background: var(--color-external);
     color: white;
-    box-shadow: 0 4px 12px rgba(23, 107, 58, 0.25);
+    box-shadow: 0 4px 12px rgba(23, 107, 120, 0.25);
   }
 
   .slide-controls,
@@ -762,8 +762,8 @@ a {
 
 .project-title-link[href^="http"]:hover,
 .project-title-link[href^="http"]:focus-visible {
-  border-color: #0f542d;
-  background: #0f542d;
+  border-color: #105561;
+  background: #105561;
   color: white;
 }
 
@@ -791,8 +791,8 @@ a {
 
 .project-link:hover,
 .project-link:focus-visible {
-  border-color: #0f542d;
-  background: #0f542d;
+  border-color: #105561;
+  background: #105561;
   color: white;
   transform: translateY(-1px);
   animation-play-state: paused;
@@ -961,7 +961,7 @@ a {
 
 .footer-contact a:hover,
 .footer-contact a:focus-visible {
-  color: #8be8aa;
+  color: #9de8ef;
 }
 
 .footer-copy {
