@@ -7,6 +7,8 @@
   --color-ink: #f7f9ff;
   --color-muted: #c0cde0;
   --color-line: rgba(159, 190, 225, 0.25);
+  --color-external: #176b3a;
+  --color-external-light: #63d98f;
   font-family: "Inter", Arial, sans-serif;
   color: #f7f9ff;
   background: var(--color-night);
@@ -276,6 +278,27 @@ a {
   transition: transform 160ms ease, box-shadow 160ms ease;
 }
 
+.hero-document-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  margin: 18px 0 0 8px;
+  padding: 0 16px;
+  border: 1px solid var(--color-external);
+  border-radius: 24px;
+  background: var(--color-external);
+  color: white;
+  font-size: 14px;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.hero-document-link:hover,
+.hero-document-link:focus-visible {
+  color: white;
+  background: #0f542d;
+  transform: translateY(-1px);
+}
+
 .primary-button:hover {
   box-shadow: 0 10px 32px rgba(0, 117, 255, 0.45);
   animation-play-state: paused;
@@ -494,6 +517,10 @@ a {
     margin-left: 0;
   }
 
+  .hero-document-link {
+    margin-left: 0;
+  }
+
   .slide-controls,
   .view-controls {
     min-width: 72px;
@@ -608,8 +635,16 @@ a {
   animation-delay: 180ms;
 }
 
+.projects-block.is-ready .project-item.is-visible:nth-child(3) {
+  animation-delay: 360ms;
+}
+
 .projects-block.is-ready .project-item.is-visible .project-title-link {
-  animation: project-float 2.8s ease-in-out 900ms infinite;
+  animation: project-vibration 3.6s ease-in-out 900ms infinite;
+}
+
+.projects-block.is-ready .project-item.is-visible .project-link {
+  animation: project-vibration 3.6s ease-in-out 1.35s infinite;
 }
 
 @keyframes project-enter {
@@ -627,12 +662,27 @@ a {
   }
 }
 
-@keyframes project-float {
-  0%, 100% {
-    transform: translateY(0);
+@keyframes project-vibration {
+  0%, 72%, 100% {
+    transform: translateX(0) rotate(0deg);
   }
-  50% {
-    transform: translateY(-5px);
+  76% {
+    transform: translateX(-2px) rotate(-1deg);
+  }
+  80% {
+    transform: translateX(2px) rotate(1deg);
+  }
+  84% {
+    transform: translateX(-2px) rotate(-1deg);
+  }
+  88% {
+    transform: translateX(2px) rotate(1deg);
+  }
+  92% {
+    transform: translateX(-1px) rotate(-0.5deg);
+  }
+  96% {
+    transform: translateX(0) rotate(0deg);
   }
 }
 
@@ -674,6 +724,20 @@ a {
   color: #74bdff;
   transform: translateY(-1px);
   text-decoration: none;
+  animation-play-state: paused;
+}
+
+.project-title-link[href^="http"] {
+  border-color: var(--color-external);
+  background: var(--color-external);
+  color: white;
+}
+
+.project-title-link[href^="http"]:hover,
+.project-title-link[href^="http"]:focus-visible {
+  border-color: #0f542d;
+  background: #0f542d;
+  color: white;
 }
 
 .project-item p {
@@ -687,17 +751,24 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  color: var(--color-accent);
+  border: 1px solid var(--color-external);
+  border-radius: 999px;
+  padding: 7px 12px;
+  background: var(--color-external);
+  color: white;
   font-size: 13px;
   font-weight: 600;
   white-space: nowrap;
+  transition: background-color 160ms ease, transform 160ms ease;
 }
 
 .project-link:hover,
 .project-link:focus-visible {
-  color: #74bdff;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  border-color: #0f542d;
+  background: #0f542d;
+  color: white;
+  transform: translateY(-1px);
+  animation-play-state: paused;
 }
 
 .project-link svg {
@@ -728,22 +799,14 @@ a {
 
 .skill-list li,
 .language-list li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: baseline;
-  gap: 5px 12px;
+  display: block;
   color: var(--color-ink);
   font-size: 14px;
 }
 
-.skill-list strong,
-.language-list strong {
-  color: var(--color-accent);
-  font-size: 13px;
-}
-
 .skill-list small {
-  grid-column: 1 / -1;
+  display: block;
+  margin-top: 5px;
   color: var(--color-muted);
   font-size: 12px;
 }
@@ -800,7 +863,7 @@ a {
 }
 
 .contact-block a {
-  color: var(--color-accent);
+  color: var(--color-external-light);
   overflow-wrap: anywhere;
 }
 
@@ -865,13 +928,13 @@ a {
 }
 
 .footer-contact a {
-  color: var(--color-muted);
+  color: var(--color-external-light);
   overflow-wrap: anywhere;
 }
 
 .footer-contact a:hover,
 .footer-contact a:focus-visible {
-  color: var(--color-accent);
+  color: #8be8aa;
 }
 
 .footer-copy {
@@ -957,9 +1020,6 @@ a {
     min-height: 40px;
     justify-content: center;
     padding: 7px 12px;
-    border: 1px solid var(--color-accent);
-    border-radius: 999px;
-    background: rgba(55, 139, 230, 0.08);
     white-space: normal;
   }
 
