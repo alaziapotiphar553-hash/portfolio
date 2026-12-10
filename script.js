@@ -38,7 +38,6 @@ const trackedSections = [
   "competences",
   "projets",
   "formations",
-  "documents",
   "contact",
 ]
   .map((id) => document.getElementById(id))
@@ -86,5 +85,29 @@ if (projectsSection && projectItems.length) {
     projectItems.forEach((item) => projectsObserver.observe(item));
   } else {
     projectItems.forEach((item) => item.classList.add("is-visible"));
+  }
+}
+
+const computerShowcase = document.querySelector(".computer-showcase");
+
+if (computerShowcase) {
+  const revealComputerShowcase = () => {
+    computerShowcase.classList.add("is-visible");
+    computerShowcase.dispatchEvent(new Event("computer-showcase:visible"));
+  };
+
+  if ("IntersectionObserver" in window) {
+    const computerShowcaseObserver = new IntersectionObserver(
+      (entries, observer) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        revealComputerShowcase();
+        observer.disconnect();
+      },
+      { threshold: 0.2 }
+    );
+
+    computerShowcaseObserver.observe(computerShowcase);
+  } else {
+    revealComputerShowcase();
   }
 }
