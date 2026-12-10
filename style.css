@@ -1094,6 +1094,16 @@ a {
   line-height: 1.6;
 }
 
+@media (max-width: 1200px) and (min-width: 821px) {
+  .project-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-item:nth-child(4) {
+    grid-column: auto;
+  }
+}
+
 .computer-showcase {
   grid-column: 1 / -1;
   min-width: 0;
@@ -1432,7 +1442,7 @@ a {
   }
 
   .skill-list {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .project-list {
@@ -1440,7 +1450,8 @@ a {
   }
 
   .project-item {
-    padding: 18px;
+    gap: 9px;
+    padding: 14px;
   }
 
   .project-item:nth-child(4) {
@@ -1596,6 +1607,11 @@ a {
 @media (max-width: 380px) {
   .skill-list {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-item {
+    min-height: 350px;
+    aspect-ratio: auto;
   }
 
   .project-title-link,
