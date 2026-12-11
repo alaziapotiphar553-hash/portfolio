@@ -58,7 +58,12 @@ const updateActiveSection = () => {
 
 window.addEventListener("scroll", updateActiveSection, { passive: true });
 window.addEventListener("resize", updateActiveSection);
-window.addEventListener("hashchange", () => setActiveLink(window.location.hash || "#accueil"));
+window.addEventListener("hashchange", () => {
+  setActiveLink(window.location.hash || "#accueil");
+  navigation?.classList.remove("is-open");
+  menuToggle?.setAttribute("aria-expanded", "false");
+  menuToggle?.setAttribute("aria-label", "Ouvrir le menu");
+});
 
 setActiveLink(window.location.hash || "#accueil");
 updateActiveSection();
