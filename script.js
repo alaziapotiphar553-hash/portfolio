@@ -63,12 +63,34 @@ window.addEventListener("hashchange", () => setActiveLink(window.location.hash |
 setActiveLink(window.location.hash || "#accueil");
 updateActiveSection();
 
+const revealCards = document.querySelectorAll(
+  ".profile-details > div, .skill-list > li, .project-item, .timeline > li, .language-list > li, .contact-card"
+);
+
+revealCards.forEach((card, index) => {
+  card.classList.add("reveal-card");
+  card.style.setProperty("--reveal-delay", `${Math.min(index % 6, 5) * 70}ms`);
+});
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle("is-visible", entry.isIntersecting);
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -5% 0px" }
+  );
+
+  revealCards.forEach((card) => revealObserver.observe(card));
+} else {
+  revealCards.forEach((card) => card.classList.add("is-visible"));
+}
+
 const projectsSection = document.getElementById("projets");
 const projectItems = projectsSection?.querySelectorAll(".project-item") ?? [];
 
 if (projectsSection && projectItems.length) {
-  projectsSection.classList.add("is-ready");
-
   if ("IntersectionObserver" in window) {
     const projectsObserver = new IntersectionObserver(
       (entries, observer) => {
@@ -87,6 +109,29 @@ if (projectsSection && projectItems.length) {
     projectItems.forEach((item) => item.classList.add("is-visible"));
   }
 }
+
+const contactForm = document.getElementById("contact-form");
+
+contactForm?.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const formData = new FormData(contactForm);
+  const name = String(formData.get("nom") ?? "").trim();
+  const email = String(formData.get("email") ?? "").trim();
+  const website = String(formData.get("site_web") ?? "").trim();
+  const subject = String(formData.get("sujet") ?? "").trim();
+  const message = String(formData.get("message") ?? "").trim();
+
+  const body = [
+    `Nom: ${name}`,
+    `Adresse e-mail: ${email}`,
+    `Site web: ${website || "Non renseigné"}`,
+    "",
+    message,
+  ].join("\n");
+
+  window.location.href = `mailto:alaziapotiphar553@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+});
 
 const computerShowcase = document.querySelector(".computer-showcase");
 
