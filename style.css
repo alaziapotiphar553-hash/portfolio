@@ -2371,13 +2371,6 @@ a {
   }
 
   .whatsapp-float {
-    right: 14px;
-    bottom: 14px;
-    width: 52px;
-    height: 52px;
-  }
-
-  .whatsapp-float span {
     display: none;
   }
 
